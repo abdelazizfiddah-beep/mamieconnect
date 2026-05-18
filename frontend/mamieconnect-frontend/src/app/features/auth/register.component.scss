@@ -1,0 +1,85 @@
+.register-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+
+  h1 {
+    color: #6a5acd;
+    text-align: center;
+    margin-bottom: 8px;
+  }
+
+  h2 {
+    text-align: center;
+    color: #444;
+    margin-bottom: 24px;
+  }
+
+  .form-group {
+    margin-bottom: 16px;
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: #555;
+      font-weight: 500;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    background: #6a5acd;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 8px;
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+  }
+
+  .erreur {
+    color: #e74c3c;
+    text-align: center;
+    margin-bottom: 8px;
+  }
+
+  .succes {
+    color: #27ae60;
+    text-align: center;
+    margin-bottom: 8px;
+
+    a {
+      color: #27ae60;
+      font-weight: 500;
+    }
+  }
+
+  p {
+    text-align: center;
+    margin-top: 16px;
+
+    a {
+      color: #6a5acd;
+      text-decoration: none;
+      font-weight: 500;
+    }
+  }
+}
